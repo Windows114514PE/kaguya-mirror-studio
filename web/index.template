@@ -15,7 +15,7 @@ __STYLE__
 <header class="top">
  <div class="wrap brand">
   <div class="identity"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="13" fill="#87eed3"/><path d="M25 8a13 13 0 1 0 7 19A13 13 0 0 1 25 8Z" fill="#111b2b"/><path d="M29 8Q29.7 13.3 35 14Q29.7 14.7 29 20Q28.3 14.7 23 14Q28.3 13.3 29 8" fill="#111b2b"/></svg><div><strong>辉夜 <em>镜面练习室</em></strong><small>我喜欢我自己　/　元旦排练</small></div></div>
-  <div class="headright"><span id="doneTag">已掌握 0 / 44</span><button id="share" title="在手机上打开"><span>手机</span>扫码</button><button id="help" aria-label="练习说明">说明</button><button id="focus" class="tint">专注全屏</button></div>
+  <div class="headright"><span id="doneTag">已掌握 0 / 44</span><button id="share" title="在手机上打开"><span>手机</span>扫码</button><button id="help" aria-label="练习说明">说明</button><button id="vrEnter" title="头显练舞：沉浸式或平面大屏">VR练舞</button><button id="focus" class="tint">专注全屏</button></div>
  </div>
 </header>
 <main class="wrap">
@@ -29,6 +29,7 @@ __STYLE__
  <span class="filler"></span><button id="resume" hidden>回到上次</button>
 </nav>
 <div id="stage">
+<div id="vrBanner" hidden><div><strong>VR 练舞 · 头显大屏</strong><span id="vrStatus"></span></div><button id="vrExit" class="tint">退出大屏 ×</button></div>
 <div class="view">
  <div class="movie" id="movie">
   <video id="film" poster="__POSTER__" playsinline webkit-playsinline preload="metadata" aria-label="镜面舞蹈示范"></video>
@@ -145,6 +146,7 @@ __FOOT__
  <span id="saying" aria-live="polite">从当前拍开始</span>
 </div>
 <div id="pair"></div><div id="pairtext"></div><div class="bottom"><button id="shotPrev">上一拍</button><button id="goShot" class="tint">跟画面练</button><button id="shotNext">下一拍</button></div></dialog>
+<canvas id="vrSurface" width="1280" height="800" hidden></canvas>
 <audio id="narrator" preload="metadata"></audio>
 <script id="narrate" type="application/json">__NARRATION__</script>
 <script id="data" type="application/json">__DATA__</script>

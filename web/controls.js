@@ -115,7 +115,7 @@ function bind(){
   if(shortcut[key]){e.preventDefault();shortcut[key]()}
  });
  window.addEventListener('pagehide',capture);
- document.addEventListener('visibilitychange',()=>{if(document.hidden&&(running||preparing)){halt();capture()}});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden&&!body.classList.contains('xr-active')&&(running||preparing)){halt();capture()}});
  new ResizeObserver(sizeMovie).observe(movie);
 }
 bind();buildList();route('cut');sizeMovie();tick();

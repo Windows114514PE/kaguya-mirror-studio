@@ -240,7 +240,7 @@ function boundary(){
  if(loop){round++;chosenTime=start;v.currentTime=start;activeR=null;refresh(start);begin($('preLoop').checked)}
  else{ended=true;chosenTime=stop-.017;v.currentTime=chosenTime;refresh(chosenTime);updateButtons();capture()}
 }
-function tick(){
+function tickFrame(){
  if(preparing){
   const t=performance.now()/1000;
   const num=5+clamp(Math.floor((t-preparing.at)/preparing.period),0,preparing.seed-1);
@@ -254,5 +254,5 @@ function tick(){
    if(Math.abs(lastSaved-t)>2){capture();lastSaved=t}
   }
  }
- requestAnimationFrame(tick);
 }
+function tick(){if(!body.classList.contains('xr-active'))tickFrame();requestAnimationFrame(tick);}

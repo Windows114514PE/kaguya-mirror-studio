@@ -57,3 +57,15 @@ footer a{margin:0 .45em;display:inline-block}
  .context{overflow-wrap:anywhere}.wrap{padding-bottom:env(safe-area-inset-bottom)}
 }
 @media(max-width:350px){.identity em{display:none}.nextBtns{gap:4px}.nextBtns button{font-size:12px;padding:4px 8px}}
+
+/* Accessible ordinary browser/VR browser flat practice, also the no-XR fallback. */
+#vrEnter{white-space:nowrap;color:var(--a);border-color:#397a72}
+#vrBanner{display:flex;align-items:center;justify-content:space-between;gap:1em;padding:.8em 1.1em;background:#14273b;border-bottom:1px solid #397a72;flex:none}
+#vrBanner>div{display:flex;flex-direction:column;gap:.25em}#vrBanner strong{font-size:1.17rem;color:var(--a)}#vrStatus{font-size:.88rem;color:#d8e6f5}#vrExit{min-height:48px;white-space:nowrap}
+.vr-flat{overflow:hidden}.vr-flat #stage{position:fixed;inset:0;z-index:25;display:flex;flex-direction:column;border:0;border-radius:0;overflow:auto;background:#0a1323}
+.vr-flat .view{min-height:0;flex:1 0 auto;height:min(62vh,740px);grid-template-columns:minmax(0,1.65fr) minmax(370px,1fr)}
+.vr-flat .movie{min-height:0}.vr-flat #coach{padding:1.3em;font-size:clamp(17px,1.6vw,25px);justify-content:space-evenly}.vr-flat #beatTitle{font-size:clamp(34px,4vw,62px)}.vr-flat #directions div{font-size:clamp(16px,1.6vw,24px)}
+.vr-flat #deck{padding:18px 22px;flex:none}.vr-flat #deck button,.vr-flat #deck select,.vr-flat .nextBtns button,.vr-flat .progress button{min-height:50px;min-width:48px;font-size:1.05rem}.vr-flat #speeds button{padding:.5em .9em}.vr-flat .seekline span{font-size:1.04rem}
+@media(max-width:850px){.headright{gap:4px}.headright button{min-width:44px}#vrEnter{font-size:.83rem}.identity em{display:none}}
+@media(max-width:750px){.vr-flat #vrBanner{order:-1;padding:10px}.vr-flat .view{display:contents}.vr-flat .movie{order:0;height:auto;aspect-ratio:16/9;flex:none}.vr-flat #deck{order:1;padding:10px}.vr-flat #coach{order:2;flex:none;padding:12px}.vr-flat #deck button,.vr-flat #deck select,.vr-flat .nextBtns button,.vr-flat .progress button{font-size:14px;min-height:48px;min-width:0}.vr-flat #speeds button{padding:5px 2px}.vr-flat #deck .ctrl>button,.vr-flat #deck .ctrl>select{font-size:12px}}
+@media(max-width:350px){#vrEnter{padding:.38em .35em}.headright{gap:3px}.identity strong{font-size:13px}}

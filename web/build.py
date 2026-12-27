@@ -52,7 +52,7 @@ def get_template(standalone,hosted_media=None):
     keys=check()
     images=({n:encode((MEDIA/'p'/(n+'.webp')).read_bytes()) for n in keys} if standalone else {})
     style=read(W/'studio.css')+'\n'+read(APP/'portable.css')
-    runtime='\n'.join(read(APP/file) for file in ['library.js','app.js','controls.js','narration.js'])+'\ndistribution.bootstrap();\n'
+    runtime='\n'.join(read(APP/file) for file in ['library.js','app.js','controls.js','narration.js','vr.js'])+'\ndistribution.bootstrap();vrStudio.init();\n'
     voice=json.loads(read(W/'calls.json'))
     if standalone:
         style='<style>'+style+'</style>'
@@ -67,8 +67,8 @@ def get_template(standalone,hosted_media=None):
         late={k:v for k,v in voice['all'].items() if k not in ready}
         voice['all']={k:v for k,v in voice['all'].items() if k in ready}
         (assets/'commands.js').write_text('Object.assign(call.all,'+js(late)+');\n',encoding='utf8',newline='\n')
-        style='<link rel="stylesheet" href="assets/studio.css?v=phone-20261227">'
-        script='<script src="assets/studio.js"></script>'
+        style='<link rel="stylesheet" href="assets/studio.css?v=vr-20261227">'
+        script='<script src="assets/studio.js?v=vr-20261227"></script>'
     cfg={'kind':'offline' if standalone else 'online','home':HOME,'total':sum((MEDIA/n).stat().st_size for n in ORDER),'dance':(MEDIA/'dance.mp4').stat().st_size,'resources':hosted_media or {}}
     edition='<script type="application/json" id="edition">'+js(cfg)+'</script>'
     icon='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="13" fill="#87eed3"/><path d="M25 8a13 13 0 1 0 7 19A13 13 0 0 1 25 8Z" fill="#111b2b"/></svg>'
