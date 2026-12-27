@@ -52,5 +52,5 @@ python web/serve.py 8765
 v1.0.0 单文件 SHA-256
 
 ```text
-5a9cf405229df182c2ec80c12e2c2489a86650b46416128d5dd6f9ff77ea3684  kaguya-studio.html
+592c31bcbe0fd69ddef1c0690665de7c7191870a434dda8616a832f8ef31f1d9  kaguya-studio.html
 ```

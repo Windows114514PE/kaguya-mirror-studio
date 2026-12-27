@@ -115,3 +115,26 @@ footer a{margin:0 .45em;display:inline-block}
 @media(max-width:780px){.shelf{grid-template-columns:1fr}.library .sectionTitle{display:block}#packState{display:inline-block;margin-top:.25em}.library{padding:.9em}.shelf button{font-size:.96em}.shelf button small{font-size:.88em}.saveRow{gap:.45em}.saveRow p{font-size:.84em}.saveRow a{font-size:.91em}#share span{display:none}.headright{gap:5px}#preview{margin:.8em 0}#preview img{width:100%}.library .shelf{margin-top:.75em}.headright button{font-size:.85rem;padding:.52em .65em}#play,#again,#prev,#next,.ctrl>button,.ctrl>select,#speeds button{font-size:14px}.tools select{font-size:14px}}
 @media(max-width:430px){.identity small{display:none}.headright{gap:4px}.headright button{font-size:13px;padding:.5em .56em}#focus{font-size:13px}.identity{gap:5px}.identity strong{font-size:16px}.identity svg{width:26px;height:26px}.identity em{font-size:13px}}
 @media(max-width:370px){.identity svg{display:none}.headright button{font-size:12px}#focus{font-size:12px}.headright{gap:3px}.identity strong{font-size:14px}.brand{gap:2px}.identity em{font-size:12px}.move{gap:4px}.move button{padding-left:.45em;padding-right:.45em}.ctrl button{font-size:13px}}
+
+/* Phone rehearsal: show controls before the long coaching notes, with touch-sized targets.
+   No fixed overlay covers the dancer, and the existing desktop layout is unchanged. */
+@media(max-width:750px){
+ #stage,.focus #stage{display:flex;flex-direction:column}
+ .view,.focus .view{display:contents}
+ .movie,.focus .movie{order:0;width:100%;height:auto;aspect-ratio:16/9;min-height:0;flex:none}
+ #deck,.focus #deck{order:1;padding:10px;flex:none}
+ #coach,.focus #coach{order:2;flex:none;border-top:1px solid var(--line)}
+ .ctrl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+ .move,#speeds{grid-column:1/-1;width:100%;margin:0;min-width:0}
+ #speeds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:2px}
+ .ctrl button,.ctrl select,.move button,#speeds button,.nextBtns button,.progress button,#lecture,#mastered{min-height:44px;min-width:44px;touch-action:manipulation}
+ .ctrl>button,.ctrl>select{padding:6px 3px;font-size:12px;min-width:0}
+ .ctrl>select{padding-right:15px!important;background-position:right 1px center!important}
+ #speeds button{padding:5px 2px;font-size:14px}
+ .move .primary{min-width:0}.move button{padding:6px 3px}
+ #seek{min-height:36px;touch-action:pan-y}
+ .headright button{min-height:44px;min-width:44px;touch-action:manipulation}
+ #waiting{max-width:92%;white-space:normal;text-align:center}
+ .context{overflow-wrap:anywhere}.wrap{padding-bottom:env(safe-area-inset-bottom)}
+}
+@media(max-width:350px){.identity em{display:none}.nextBtns{gap:4px}.nextBtns button{font-size:12px;padding:4px 8px}}
