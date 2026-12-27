@@ -2,7 +2,7 @@
 
 跟着《我喜欢我自己》练动作。面对屏幕，画面左边跟自己的左边，右边跟右边。
 
-**[进入练习室](https://windows114514pe.github.io/kaguya-mirror-studio/)　[直接练 C1 副歌](https://windows114514pe.github.io/kaguya-mirror-studio/#C1)　[保存单文件版](https://github.com/Windows114514PE/kaguya-mirror-studio/releases/latest/download/kaguya-studio.html)**
+**[进入练习室](https://windows114514pe.github.io/kaguya-mirror-studio/)　[直接练 C1 副歌](https://windows114514pe.github.io/kaguya-mirror-studio/#C1)　[单文件离线版说明](#offline)**
 
 ![镜面练习室起势](web/first.webp)
 
@@ -12,7 +12,7 @@
 | --- | --- |
 | 把当前这句发给同伴 | 点「扫码」，复制带编号的链接。二维码指向练习室首页 |
 | 查某个动作 | 在「选一句练」里输入编号或关键词，比如 C1、捂嘴 |
-| 脱网练习 | 下载约 452 MB 的完整 HTML，保存到电脑后用 Chrome 或 Edge 打开即可 |
+| 脱网练习 | 使用已交付的约 452 MB 单文件 HTML；保存到电脑后用 Chrome 或 Edge 打开即可 |
 | 在手机上练 | 用手机浏览器打开在线版。进度存在该浏览器内 |
 | 找演出文件 | 页面底部「排练与上台」可以预览或保存音乐、彩排、速记图和 62 页 PDF |
 
@@ -21,6 +21,11 @@
 主段 03:25.25，拆成 44 句、330 个大拍。前后补段另有 10 句、80 拍，共 820 张半拍图。主视频 1280 × 720、60 帧，补段只有画面和教学提示。大拍间隔约 0.622 秒。手腕与脚踝标记经过姿态估计和人工对照，遮挡处会有偏差。
 
 [原视频](https://www.youtube.com/watch?v=aLafw8LK3ok) 的 00:25 对应有声截段的起点。上台短版时长 01:02.30，长版 03:26.55，保留现场声。长版结尾接了同一录音较早的副歌尾音。分句和动作命名用于排练，原画、歌曲及编舞的权利归原权利人所有。
+
+<a id="offline"></a>
+## 单文件离线版
+
+现有 GitHub Release 尚无可用下载附件，页面不再链接到失效的下载地址。已交付给原使用者的单文件 HTML 可直接双击打开，不依赖旁边的素材目录，也不需要联网。其他使用者可从自己有权使用的本地素材构建；本次收尾没有新增上传音乐或视频文件。
 
 ## 从源码构建
 

@@ -11,7 +11,7 @@ DOCS=ROOT/'docs'
 MEDIA=DOCS/'media'
 GITHUB='https://github.com/Windows114514PE/kaguya-mirror-studio'
 HOME='https://windows114514pe.github.io/kaguya-mirror-studio/'
-DOWNLOAD=GITHUB+'/releases/latest/download/kaguya-studio.html'
+DOWNLOAD=GITHUB+'#offline'
 FILES=[
  ('副歌与整段','按需选练',[
  ('chorus.mp4','副歌三遍','02:08','06-副歌三遍','第一遍只走脚，第二遍加手，最后跟原速。'),
@@ -79,7 +79,7 @@ def get_template(standalone,hosted_media=None):
       'ERROR':'请确认 HTML 下载完整，再用 Chrome 或 Edge 打开。' if standalone else '请确认网络连接后重试。也可以先看下方的分拍图解。',
       'STATE':'载入配套内容…' if standalone else '点击预览或保存',
       'ONLINE':HOME,'RESOURCES':resource_cards(),'STYLE':style,
-      'FOOT':('单文件版 · 排练无需联网。' if standalone else '<a href="'+DOWNLOAD+'" rel="noreferrer noopener" target="_blank">下载单文件离线版</a>'),
+      'FOOT':('单文件版 · 排练无需联网。' if standalone else '<a href="'+DOWNLOAD+'" rel="noreferrer noopener" target="_blank">单文件离线版说明</a>'),
       'THUMBS':js(images),'CALLS':js(voice),'SCRIPT':edition+'\n'+script,
       **{k:js(json.loads(read(W/v))) for k,v in [('NARRATION','narration.json'),('DATA','data.json'),('VOICE','voices.json'),('POINTS','points.json')]}}
     html=re.sub(r'__([A-Z]+)__',lambda m:values.get(m[1],m[0]),read(APP/'index.template'))
