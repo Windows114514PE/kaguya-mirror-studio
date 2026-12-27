@@ -67,7 +67,7 @@ def get_template(standalone,hosted_media=None):
         late={k:v for k,v in voice['all'].items() if k not in ready}
         voice['all']={k:v for k,v in voice['all'].items() if k in ready}
         (assets/'commands.js').write_text('Object.assign(call.all,'+js(late)+');\n',encoding='utf8',newline='\n')
-        style='<link rel="stylesheet" href="assets/studio.css">'
+        style='<link rel="stylesheet" href="assets/studio.css?v=phone-20261227">'
         script='<script src="assets/studio.js"></script>'
     cfg={'kind':'offline' if standalone else 'online','home':HOME,'total':sum((MEDIA/n).stat().st_size for n in ORDER),'dance':(MEDIA/'dance.mp4').stat().st_size,'resources':hosted_media or {}}
     edition='<script type="application/json" id="edition">'+js(cfg)+'</script>'
