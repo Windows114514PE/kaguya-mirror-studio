@@ -1,0 +1,22 @@
+* text=auto
+*.html text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.ps1 text eol=crlf
+*.template text eol=lf
+*.srt text eol=lf
+*.ass text eol=lf
+*.ffconcat text eol=lf
+*.mp4 binary -delta
+*.m4a binary -delta
+*.mp3 binary -delta
+*.jpg binary -delta
+*.png binary -delta
+*.webp binary -delta
+*.pdf binary -delta
+*.npz binary -delta
+*.npy binary -delta

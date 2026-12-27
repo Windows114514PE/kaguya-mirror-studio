@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c1220">
+<title>辉夜 · 我喜欢我自己　镜面练习室</title>
+<meta name="description" content="辉夜《我喜欢我自己》镜面练习室。分段、慢放、逐拍对照和语音讲解，跟自己的左右跳。">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="__ICON__">
+__STYLE__
+</head>
+<body>
+<noscript>请使用开启 JavaScript 的浏览器打开练习室。</noscript>
+<header class="top">
+ <div class="wrap brand">
+  <div class="identity"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="13" fill="#87eed3"/><path d="M25 8a13 13 0 1 0 7 19A13 13 0 0 1 25 8Z" fill="#111b2b"/><path d="M29 8Q29.7 13.3 35 14Q29.7 14.7 29 20Q28.3 14.7 23 14Q28.3 13.3 29 8" fill="#111b2b"/></svg><div><strong>辉夜 <em>镜面练习室</em></strong><small>我喜欢我自己　/　元旦排练</small></div></div>
+  <div class="headright"><span id="doneTag">已掌握 0 / 44</span><button id="share" title="在手机上打开"><span>手机</span>扫码</button><button id="help" aria-label="练习说明">说明</button><button id="focus" class="tint">专注全屏</button></div>
+ </div>
+</header>
+<main class="wrap">
+<nav id="routes" aria-label="练习范围">
+ <button data-route="cut" class="sel">08 有声全段 <small>03:25</small></button>
+ <button data-route="short">元旦短版 <small>01:01</small></button>
+ <button data-route="chorus">副歌一 <small>00:26</small></button>
+ <button data-route="start">开场补段 <small>00:25</small></button>
+ <button data-route="end">结尾补段 <small>00:25</small></button>
+ <button data-route="all">正舞全长 <small>04:15</small></button>
+ <span class="filler"></span><button id="resume" hidden>回到上次</button>
+</nav>
+<div id="stage">
+<div class="view">
+ <div class="movie" id="movie">
+  <video id="film" poster="__POSTER__" playsinline webkit-playsinline preload="metadata" aria-label="镜面舞蹈示范"></video>
+  <canvas id="overlay" width="1920" height="1080" aria-hidden="true"></canvas>
+  <span id="mirrorflag">镜面　左跟左 · 右跟右</span>
+  <button id="exit" hidden>退出专注</button>
+  <div id="waiting">__WAIT__</div>
+  <div id="prepare" hidden><span>预 备</span><b id="preCount">5</b><strong id="initPose"></strong></div>
+  <div id="error" hidden><b>示范暂时没载入</b><p>__ERROR__</p><button id="retry">重新载入</button></div>
+ </div>
+ <section id="coach">
+  <div class="minirow">
+   <div><span id="flag">A0</span><b id="part">切入</b></div>
+   <div class="nextBtns"><button id="prevG" title="上一句 [">上一句</button><button id="nextG" title="下一句 ]">下一句</button></div>
+  </div>
+  <div class="ht"><h1 id="title"></h1><div class="smalltools"><button id="lecture" class="tint" title="停在这一拍，听脚步、手位和神态的分解">听讲解</button><button id="mastered" title="在本机记下已经学会的句子">☆ 学会了</button></div></div>
+  <div class="progress" id="progress"></div>
+  <div id="beatTitle"><b id="num"></b><b id="action"></b></div>
+  <div class="follow"><span>接着</span><strong id="nextAct"></strong></div>
+  <div id="directions">
+    <div><b>脚步</b><span id="feet"></span></div>
+    <div><b>手位</b><span id="arms"></span></div>
+    <div><b>神态</b><span id="face"></span></div>
+  </div>
+  <div class="mnemonic" id="mnemonic"></div>
+ </section>
+</div>
+<div id="deck">
+ <div class="seekline">
+  <span id="time">00:00.00</span><input type="range" id="seek" min="0" max="205.25" step=".001" value="0" aria-label="移动时间线"><span id="duration">03:25.25</span>
+ </div>
+ <div class="ctrl">
+  <div class="move">
+   <button id="play" class="primary" title="播放或暂停 空格">▶ 开始</button>
+   <button id="again" title="返回选区起点">↺ 重来</button>
+   <button id="prev" title="往前退半拍 ←">− 半拍</button><button id="next" title="往后进半拍 →">+ 半拍</button>
+  </div>
+  <div id="speeds" aria-label="播放速度"><button data-speed=".4">0.4</button><button data-speed=".5">0.5</button><button data-speed=".65" class="sel">0.65</button><button data-speed=".8">0.8</button><button data-speed="1">原速</button></div>
+  <select id="voice" aria-label="中文提示"><option value="call">喊动作</option><option value="count">数拍子</option><option value="off">关口令</option></select>
+  <button id="loop">循环关</button><button id="one" class="tint">循环这句</button>
+  <button id="tools" aria-expanded="false">更多 ▾</button>
+ </div>
+ <div class="tools" id="setting" hidden>
+   <div><label><input type="checkbox" id="withIntro" checked>起跳前数四拍</label><label><input type="checkbox" id="preLoop">循环也预备</label></div>
+   <div><label>音乐 <input aria-label="音乐音量" id="music" type="range" min="0" max="100" value="58"></label><label>口令 <input aria-label="口令音量" id="speech" type="range" min="0" max="100" value="82"></label></div>
+   <div><button id="frameLess">− 1 帧</button><button id="frameMore">+ 1 帧</button>
+   <select id="zoom" aria-label="画面取景"><option value="all">全身</option><option value="wide">原画幅</option><option value="arm">放大上身</option><option value="foot">放大脚步</option></select>
+   <select id="joint" aria-label="动作辅助"><option value="off">关动作辅助</option><option value="feet">看脚踝</option><option value="hand">看手腕</option><option value="both">手脚都看</option></select></div>
+   <div><button id="markA">设起点 A</button><button id="markB">设终点 B</button><button id="unmark">清除区间</button><span id="abInfo"></span></div>
+ </div>
+ <div class="context"><span id="where"></span><span id="tinyTips">点画面暂停　← → 进退半拍　, . 逐帧</span></div>
+</div>
+</div>
+<div id="summary">
+ <div><h3>这句怎么连</h3><p id="tip"></p></div>
+ <div><h3>来不及时这样跳</h3><p id="easy"></p></div>
+</div>
+<section class="study">
+ <aside id="directory">
+  <div class="dirhead"><div><h2>选一句练</h2><span>44 句 + 补段 10 句</span></div><input id="find" type="search" placeholder="搜编号或动作，如 C1、捂嘴" aria-label="搜索编号或动作"></div>
+  <div class="filter"><button class="sel" data-list="core">08 全段</button><button data-list="bonus">补段</button><button data-list="todo">待练</button></div>
+  <div id="list"></div>
+ </aside>
+ <div id="detail">
+  <div class="dt"><div><h2 id="dtitle">逐拍对照</h2><p id="dtime"></p></div><button id="backUp">回到画面</button></div>
+  <p class="muted">点照片暂停到这个姿势，点「详解」放大听讲。数字是主拍，&amp; 是后半拍。图选自每拍内有代表性的瞬间。</p>
+  <div id="rows"></div>
+  <div class="bottom"><button id="backPrev">上一句</button><button id="master2" class="tint">标为学会</button><button id="backNext">下一句</button></div>
+ </div>
+</section>
+<section class="library" id="resources">
+ <div class="sectionTitle"><div><h2>排练与上台</h2><p>上台音乐没有数拍。右腿站稳，左脚跟向前，右拳靠额。音乐一响就动。</p></div>
+ <small id="packState" role="status">__STATE__</small></div>
+ <div class="shelf">__RESOURCES__</div>
+</section>
+<footer>原画已做镜面处理，遮挡处的重心有推断。开场、结尾补段只有画面和教学提示。学习进度只存在当前浏览器。<br>
+__FOOT__
+<a href="https://www.youtube.com/watch?v=aLafw8LK3ok" target="_blank" rel="noopener noreferrer">原视频</a>
+<a href="https://github.com/Windows114514PE/kaguya-mirror-studio" target="_blank" rel="noopener noreferrer">GitHub 源码</a>
+</footer>
+</main>
+<dialog id="sharing"><div class="dialogHead"><h2>手机扫码练习</h2><button class="close" aria-label="关闭分享">关闭 ×</button></div>
+<div class="shareCopy"><img src="__QR__" width="210" height="210" alt="在线练习室二维码">
+<p>扫码进入在线版，也可以把当前这一句发给同伴。</p>
+<div><a id="webEntry" href="__ONLINE__" target="_blank" rel="noopener noreferrer">打开在线版</a><button id="copyLink" class="tint">复制这句的链接</button></div>
+<input type="text" id="shareLink" readonly aria-label="当前句的在线链接"><small id="copyHint" role="status">扫码和分享链接需要联网。练习记录留在本机。</small></div></dialog>
+<dialog id="extras"><div class="dialogHead"><h2 id="mediaTitle"></h2><button class="close">关闭 ×</button></div>
+<div id="preview"></div><div class="saveRow"><p id="mediaHint" role="status"></p><a id="fileSave" download>保存文件</a></div></dialog>
+<div id="toast" role="status" hidden></div>
+<dialog id="guide"><div class="dialogHead"><h2>跟着自己的左右跳</h2><button class="close">关闭 ×</button></div>
+<div class="guidebody">
+ <h3>第一次练，先试 C1</h3>
+ <p>点“副歌一”，速度选 0.5，听口令。B3 最后一拍当预备拍的八，先抬右手。过白光，两手举高，再依次勾右脚、勾左脚，手指落到肩前。想把这一句多练几遍，点“循环这句”。</p>
+ <h3>听懂了再动</h3>
+ <p>点“听讲解”，从当前拍开始听脚步、手位和神态。想拆开练，可以单选脚步或手位。勾选“连到句尾”会逐拍讲到这句结束。点“跟画面练”回到对应拍，切到慢速再练。</p>
+ <h3>数字和 &amp; 怎么读</h3>
+ <p>一个大拍约 0.622 秒。数“二、和”时，二是主拍，和是后半拍。提示会在这两个时刻切换，照片会选动作更清楚的瞬间。短句按动作重新从一开始，遇到四、五、六拍的句子直接换组。</p>
+ <h3>练左还是练右</h3>
+ <p>面对屏幕，把画面当镜子。画面左边跟自己的左边，右边跟右边。转身时记行进方向和下一次回正的位置。鞋子被字幕挡住时，先看膝盖和腰带的移动。放大取景只用于看局部，完整动作请看全身。</p>
+ <h3>设一段反复练</h3>
+ <p>在“更多”里用 A 记开头，移动时间线，再用 B 记结尾。点“循环这句”可快速练当前句。听口令会稍微提前报动作，数拍子对着主拍。预备拍只在选区起点响起。开场前四声都数完再跟着画面走。</p>
+ <h3>画面和声音从哪来</h3>
+ <p>“08”时间从有声片段开头算。全长时间比它多 25 秒。正舞演到约 04:15，之后的花絮没有编入练习。补段没有对应的原声，数拍按画面估计。元旦短版在 D1 第 1 拍后半收住，实际演出用短版音乐，最后让右前臂斜过头顶，左手靠额，两手指尖向上，笑着留两拍。</p>
+ <h3>动作辅助</h3>
+ <p>“更多”里可打开手腕或脚踝标记。青色对应你的左侧，黄色对应右侧。它来自对原画的姿态估计，遮挡、闪白、转背时会省略不稳的点。标记只帮助找位置，遇到偏差请按原画和文字练。</p>
+ <h3>键盘</h3><p>空格播放或暂停　← → 进退半拍　逗号、句号进退一帧　[ ] 切上一句或下一句　L 循环这句　F 专注模式　Esc 退出</p>
+</div></dialog>
+<dialog id="lightbox"><div class="dialogHead"><h2 id="cap"></h2><button class="close">关闭 ×</button></div>
+<div class="talkbar">
+ <button id="speak" class="primary">▶ 听这一拍</button>
+ <select id="listenTo" aria-label="选择讲解内容"><option value="0">完整讲解</option><option value="1">只听脚步</option><option value="2">只听手位</option><option value="3">只听神态</option></select>
+ <select id="speakRate" aria-label="讲解速度"><option value=".85">慢讲</option><option value="1" selected>正常</option><option value="1.2">快讲</option></select>
+ <label><input id="through" type="checkbox" checked>连到句尾</label>
+ <span id="saying" aria-live="polite">从当前拍开始</span>
+</div>
+<div id="pair"></div><div id="pairtext"></div><div class="bottom"><button id="shotPrev">上一拍</button><button id="goShot" class="tint">跟画面练</button><button id="shotNext">下一拍</button></div></dialog>
+<audio id="narrator" preload="metadata"></audio>
+<script id="narrate" type="application/json">__NARRATION__</script>
+<script id="data" type="application/json">__DATA__</script>
+<script id="thumbs" type="application/json">__THUMBS__</script>
+<script id="voiceData" type="application/json">__VOICE__</script>
+<script id="callData" type="application/json">__CALLS__</script>
+<script id="points" type="application/json">__POINTS__</script>
+__SCRIPT__
+__PAYLOAD__
+</body></html>

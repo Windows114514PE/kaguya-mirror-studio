@@ -1,0 +1,264 @@
+ffconcat version 1.0
+file 'feet/p0.png'
+option framerate 60
+duration 1.5666666667
+file 'feet/p1.png'
+option framerate 60
+duration 1.2333333333
+file 'feet/p2.png'
+option framerate 60
+duration 1.2500000000
+file 'feet/p3.png'
+option framerate 60
+duration 1.2500000000
+file 'feet/b114.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b115.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b116.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b117.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b118.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b119.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b120.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b121.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b122.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b123.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b124.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b125.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b126.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b127.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b128.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b129.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b130.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b131.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b132.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b133.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b134.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b135.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b136.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b137.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b138.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b139.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b140.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b141.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b142.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b143.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b144.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b145.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b146.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b147.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b148.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b149.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b150.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b151.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b152.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b153.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b154.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b155.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b156.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b157.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b158.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b159.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b160.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b161.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b162.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b163.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b164.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b165.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b166.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b167.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b168.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b169.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b170.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b171.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b172.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b173.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b174.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b175.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b176.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b177.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b178.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b179.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b180.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b181.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b182.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b183.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b184.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b185.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b186.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b187.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b188.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b189.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b190.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b191.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b192.png'
+option framerate 60
+duration 0.6333333333
+file 'feet/b193.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b194.png'
+option framerate 60
+duration 0.6166666667
+file 'feet/b195.png'
+option framerate 60
+duration 0.1833333333
+file 'feet/end.png'
+option framerate 60
+duration 2.9333333333
+file 'feet/end.png'
+option framerate 60

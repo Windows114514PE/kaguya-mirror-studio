@@ -1,0 +1,264 @@
+ffconcat version 1.0
+file 'arms/p0.png'
+option framerate 60
+duration 1.1500000000
+file 'arms/p1.png'
+option framerate 60
+duration 0.8166666667
+file 'arms/p2.png'
+option framerate 60
+duration 0.8333333333
+file 'arms/p3.png'
+option framerate 60
+duration 0.8333333333
+file 'arms/b114.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b115.png'
+option framerate 60
+duration 0.4000000000
+file 'arms/b116.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b117.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b118.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b119.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b120.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b121.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b122.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b123.png'
+option framerate 60
+duration 0.4000000000
+file 'arms/b124.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b125.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b126.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b127.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b128.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b129.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b130.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b131.png'
+option framerate 60
+duration 0.4000000000
+file 'arms/b132.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b133.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b134.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b135.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b136.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b137.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b138.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b139.png'
+option framerate 60
+duration 0.4000000000
+file 'arms/b140.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b141.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b142.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b143.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b144.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b145.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b146.png'
+option framerate 60
+duration 0.4000000000
+file 'arms/b147.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b148.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b149.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b150.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b151.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b152.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b153.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b154.png'
+option framerate 60
+duration 0.4000000000
+file 'arms/b155.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b156.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b157.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b158.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b159.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b160.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b161.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b162.png'
+option framerate 60
+duration 0.4000000000
+file 'arms/b163.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b164.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b165.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b166.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b167.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b168.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b169.png'
+option framerate 60
+duration 0.4000000000
+file 'arms/b170.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b171.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b172.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b173.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b174.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b175.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b176.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b177.png'
+option framerate 60
+duration 0.4000000000
+file 'arms/b178.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b179.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b180.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b181.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b182.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b183.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b184.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b185.png'
+option framerate 60
+duration 0.4000000000
+file 'arms/b186.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b187.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b188.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b189.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b190.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b191.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b192.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b193.png'
+option framerate 60
+duration 0.4000000000
+file 'arms/b194.png'
+option framerate 60
+duration 0.4166666667
+file 'arms/b195.png'
+option framerate 60
+duration 0.1333333333
+file 'arms/end.png'
+option framerate 60
+duration 1.9500000000
+file 'arms/end.png'
+option framerate 60

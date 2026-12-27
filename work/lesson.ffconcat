@@ -1,0 +1,1998 @@
+ffconcat version 1.0
+file 'lesson/p0.png'
+option framerate 60
+duration 1.2666666667
+file 'lesson/p1.png'
+option framerate 60
+duration 0.9666666667
+file 'lesson/p2.png'
+option framerate 60
+duration 0.9500000000
+file 'lesson/p3.png'
+option framerate 60
+duration 0.9666666667
+file 'lesson/b0.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b1.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b2.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b3.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b4.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b5.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b6.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b7.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b8.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b9.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b10.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b11.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b12.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b13.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b14.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b15.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b16.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b17.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b18.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b19.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b20.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b21.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b22.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b23.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b24.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b25.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b26.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b27.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b28.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b29.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b30.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b31.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b32.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b33.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b34.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b35.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b36.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b37.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b38.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b39.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b40.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b41.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b42.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b43.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b44.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b45.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b46.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b47.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b48.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b49.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b50.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b51.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b52.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b53.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b54.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b55.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b56.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b57.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b58.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b59.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b60.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b61.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b62.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b63.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b64.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b65.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b66.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b67.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b68.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b69.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b70.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b71.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b72.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b73.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b74.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b75.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b76.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b77.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b78.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b79.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b80.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b81.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b82.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b83.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b84.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b85.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b86.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b87.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b88.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b89.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b90.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b91.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b92.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b93.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b94.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b95.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b96.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b97.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b98.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b99.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b100.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b101.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b102.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b103.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b104.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b105.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b106.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b107.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b108.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b109.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b110.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b111.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b112.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b113.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b114.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b115.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b116.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b117.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b118.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b119.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b120.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b121.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b122.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b123.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b124.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b125.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b126.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b127.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b128.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b129.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b130.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b131.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b132.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b133.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b134.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b135.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b136.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b137.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b138.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b139.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b140.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b141.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b142.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b143.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b144.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b145.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b146.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b147.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b148.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b149.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b150.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b151.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b152.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b153.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b154.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b155.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b156.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b157.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b158.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b159.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b160.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b161.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b162.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b163.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b164.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b165.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b166.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b167.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b168.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b169.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b170.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b171.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b172.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b173.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b174.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b175.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b176.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b177.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b178.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b179.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b180.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b181.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b182.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b183.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b184.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b185.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b186.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b187.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b188.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b189.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b190.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b191.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b192.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b193.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b194.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b195.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b196.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b197.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b198.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b199.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b200.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b201.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b202.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b203.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b204.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b205.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b206.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b207.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b208.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b209.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b210.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b211.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b212.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b213.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b214.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b215.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b216.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b217.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b218.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b219.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b220.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b221.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b222.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b223.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b224.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b225.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b226.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b227.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b228.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b229.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b230.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b231.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b232.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b233.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b234.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b235.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b236.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b237.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b238.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b239.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b240.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b241.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b242.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b243.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b244.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b245.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b246.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b247.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b248.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b249.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b250.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b251.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b252.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b253.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b254.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b255.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b256.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b257.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b258.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b259.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b260.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b261.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b262.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b263.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b264.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b265.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b266.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b267.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b268.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b269.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b270.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b271.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b272.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b273.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b274.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b275.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b276.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b277.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b278.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b279.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b280.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b281.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b282.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b283.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b284.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b285.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b286.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b287.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b288.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b289.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b290.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b291.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b292.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b293.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b294.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b295.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b296.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b297.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b298.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b299.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b300.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b301.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b302.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b303.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b304.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b305.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b306.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b307.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b308.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b309.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b310.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b311.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b312.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b313.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b314.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b315.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b316.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b317.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b318.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b319.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b320.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b321.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b322.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b323.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b324.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b325.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b326.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b327.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b328.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b329.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b330.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b331.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b332.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b333.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b334.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b335.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b336.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b337.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b338.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b339.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b340.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b341.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b342.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b343.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b344.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b345.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b346.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b347.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b348.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b349.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b350.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b351.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b352.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b353.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b354.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b355.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b356.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b357.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b358.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b359.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b360.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b361.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b362.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b363.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b364.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b365.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b366.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b367.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b368.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b369.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b370.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b371.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b372.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b373.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b374.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b375.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b376.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b377.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b378.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b379.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b380.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b381.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b382.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b383.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b384.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b385.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b386.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b387.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b388.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b389.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b390.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b391.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b392.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b393.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b394.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b395.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b396.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b397.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b398.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b399.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b400.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b401.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b402.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b403.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b404.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b405.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b406.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b407.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b408.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b409.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b410.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b411.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b412.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b413.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b414.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b415.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b416.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b417.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b418.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b419.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b420.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b421.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b422.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b423.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b424.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b425.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b426.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b427.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b428.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b429.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b430.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b431.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b432.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b433.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b434.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b435.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b436.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b437.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b438.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b439.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b440.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b441.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b442.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b443.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b444.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b445.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b446.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b447.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b448.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b449.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b450.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b451.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b452.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b453.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b454.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b455.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b456.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b457.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b458.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b459.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b460.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b461.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b462.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b463.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b464.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b465.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b466.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b467.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b468.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b469.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b470.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b471.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b472.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b473.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b474.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b475.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b476.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b477.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b478.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b479.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b480.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b481.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b482.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b483.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b484.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b485.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b486.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b487.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b488.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b489.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b490.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b491.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b492.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b493.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b494.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b495.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b496.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b497.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b498.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b499.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b500.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b501.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b502.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b503.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b504.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b505.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b506.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b507.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b508.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b509.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b510.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b511.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b512.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b513.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b514.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b515.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b516.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b517.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b518.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b519.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b520.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b521.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b522.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b523.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b524.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b525.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b526.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b527.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b528.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b529.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b530.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b531.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b532.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b533.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b534.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b535.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b536.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b537.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b538.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b539.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b540.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b541.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b542.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b543.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b544.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b545.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b546.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b547.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b548.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b549.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b550.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b551.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b552.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b553.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b554.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b555.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b556.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b557.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b558.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b559.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b560.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b561.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b562.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b563.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b564.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b565.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b566.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b567.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b568.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b569.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b570.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b571.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b572.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b573.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b574.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b575.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b576.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b577.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b578.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b579.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b580.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b581.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b582.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b583.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b584.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b585.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b586.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b587.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b588.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b589.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b590.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b591.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b592.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b593.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b594.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b595.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b596.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b597.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b598.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b599.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b600.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b601.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b602.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b603.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b604.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b605.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b606.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b607.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b608.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b609.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b610.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b611.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b612.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b613.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b614.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b615.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b616.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b617.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b618.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b619.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b620.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b621.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b622.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b623.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b624.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b625.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b626.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b627.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b628.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b629.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b630.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b631.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b632.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b633.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b634.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b635.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b636.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b637.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b638.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b639.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b640.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b641.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b642.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b643.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b644.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b645.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b646.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b647.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b648.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b649.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b650.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b651.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b652.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b653.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b654.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b655.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b656.png'
+option framerate 60
+duration 0.4666666667
+file 'lesson/b657.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b658.png'
+option framerate 60
+duration 0.4833333333
+file 'lesson/b659.png'
+option framerate 60
+duration 0.4166666667
+file 'lesson/end.png'
+option framerate 60
+duration 2.2666666667
+file 'lesson/end.png'
+option framerate 60

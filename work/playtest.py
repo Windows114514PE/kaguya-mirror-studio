@@ -1,0 +1,43 @@
+from data import *
+from playwright.sync_api import sync_playwright
+import sys,time
+def openstudio(pl,w=1440,h=920):
+ b=pl.chromium.launch(executable_path=r'C:\Program Files\Google\Chrome\Application\chrome.exe',headless=True,args=['--disable-extensions','--no-first-run'])
+ page=b.new_page(viewport={'width':w,'height':h})
+ errors=[];page.on('pageerror',lambda ex:errors.append(str(ex)));page.on('console',lambda msg: print(msg.type,msg.text[:200]) if msg.type in ['error','warning'] else None)
+ page.on('requestfailed',lambda req:print('reqFailed',req.url[:90],req.failure))
+ t=time.time();page.goto(next(O.glob('01-*.html')).resolve().as_uri(),wait_until='domcontentloaded')
+ page.wait_for_timeout(650)
+ print('load',round(time.time()-t,2),errors)
+ print(page.evaluate("""()=>[film.duration,film.currentTime,film.readyState,film.error?.message,document.getElementById('title').innerText,document.getElementById('play').disabled,film.paused]"""),flush=True)
+ return b,page,errors
+def snap(p,n):p.screenshot(path=str(W/(n+'.jpg')),quality=90,type='jpeg')
+if __name__=='__main__':
+ with sync_playwright() as pl:
+  b,p,e=openstudio(pl)
+  snap(p,'desk')
+  if e:print(e);sys.exit(1)
+  p.set_default_timeout(5000)
+  p.locator('#find').fill('C1')
+  p.locator('[data-go="C1"]').click()
+  p.locator('[data-beat="2"]').click()
+  p.locator('#next').click()
+  p.locator('#tools').click()
+  p.locator('#joint').select_option('both')
+  p.wait_for_timeout(250)
+  snap(p,'showc')
+  p.locator('#tools').click()
+  p.locator('#detail').evaluate("x=>x.scrollIntoView({block:'start',behavior:'instant'})")
+  p.wait_for_timeout(150)
+  snap(p,'below')
+  p.locator('[data-pair="58"]').click()
+  snap(p,'light')
+  p.locator('#goShot').click()
+  p.set_viewport_size({'width':390,'height':844})
+  p.evaluate("scrollTo({top:0,behavior:'instant'})"); p.wait_for_timeout(230)
+  snap(p,'mobile')
+  print(p.evaluate("()=>[document.documentElement.scrollWidth,window.innerWidth,document.querySelector('#coach').clientHeight]"))
+  p.set_viewport_size({'width':1280,'height':720});p.wait_for_timeout(110)
+  snap(p,'low')
+  print('errors',e)
+  b.close()

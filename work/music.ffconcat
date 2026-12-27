@@ -1,0 +1,264 @@
+ffconcat version 1.0
+file 'music/p0.png'
+option framerate 60
+duration 0.9333333333
+file 'music/p1.png'
+option framerate 60
+duration 0.6333333333
+file 'music/p2.png'
+option framerate 60
+duration 0.6166666667
+file 'music/p3.png'
+option framerate 60
+duration 0.6166666667
+file 'music/b114.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b115.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b116.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b117.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b118.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b119.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b120.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b121.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b122.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b123.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b124.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b125.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b126.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b127.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b128.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b129.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b130.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b131.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b132.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b133.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b134.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b135.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b136.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b137.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b138.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b139.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b140.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b141.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b142.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b143.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b144.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b145.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b146.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b147.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b148.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b149.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b150.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b151.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b152.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b153.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b154.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b155.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b156.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b157.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b158.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b159.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b160.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b161.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b162.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b163.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b164.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b165.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b166.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b167.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b168.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b169.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b170.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b171.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b172.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b173.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b174.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b175.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b176.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b177.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b178.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b179.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b180.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b181.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b182.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b183.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b184.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b185.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b186.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b187.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b188.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b189.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b190.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b191.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b192.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b193.png'
+option framerate 60
+duration 0.3166666667
+file 'music/b194.png'
+option framerate 60
+duration 0.3000000000
+file 'music/b195.png'
+option framerate 60
+duration 0.1000000000
+file 'music/end.png'
+option framerate 60
+duration 1.8000000000
+file 'music/end.png'
+option framerate 60

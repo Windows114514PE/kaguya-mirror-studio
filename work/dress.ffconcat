@@ -1,0 +1,18 @@
+ffconcat version 1.0
+file 'pre/0.png'
+option framerate 60
+duration 0.8666666667
+file 'pre/1.png'
+option framerate 60
+duration 0.6333333333
+file 'pre/2.png'
+option framerate 60
+duration 0.6166666667
+file 'pre/3.png'
+option framerate 60
+duration 0.5166666667
+file 'pre/4.png'
+option framerate 60
+duration 62.3000000000
+file 'pre/4.png'
+option framerate 60
