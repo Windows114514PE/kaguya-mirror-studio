@@ -36,9 +36,10 @@ __STYLE__
   <canvas id="overlay" width="1920" height="1080" aria-hidden="true"></canvas>
   <span id="mirrorflag">镜面　左跟左 · 右跟右</span>
   <button id="exit" hidden>退出专注</button>
-  <div id="waiting">__WAIT__</div>
+  <button id="toggleCoach" aria-controls="coach" aria-expanded="true" title="显示或收起数拍栏 (H)">收起数拍栏</button>
+  <div id="waiting" role="status">__WAIT__</div>
   <div id="prepare" hidden><span>预 备</span><b id="preCount">5</b><strong id="initPose"></strong></div>
-  <div id="error" hidden><b>示范暂时没载入</b><p>__ERROR__</p><button id="retry">重新载入</button></div>
+  <div id="error" hidden><b>示范暂时没载入</b><p id="movieError">__ERROR__</p><button id="retry">重新载入</button></div>
  </div>
  <section id="coach">
   <div class="minirow">
@@ -135,7 +136,7 @@ __FOOT__
  <p>“08”时间从有声片段开头算。全长时间比它多 25 秒。正舞演到约 04:15，之后的花絮没有编入练习。补段没有对应的原声，数拍按画面估计。元旦短版在 D1 第 1 拍后半收住，实际演出用短版音乐，最后让右前臂斜过头顶，左手靠额，两手指尖向上，笑着留两拍。</p>
  <h3>动作辅助</h3>
  <p>“更多”里可打开手腕或脚踝标记。青色对应你的左侧，黄色对应右侧。它来自对原画的姿态估计，遮挡、闪白、转背时会省略不稳的点。标记只帮助找位置，遇到偏差请按原画和文字练。</p>
- <h3>键盘</h3><p>空格播放或暂停　← → 进退半拍　逗号、句号进退一帧　[ ] 切上一句或下一句　L 循环这句　F 专注模式　Esc 退出</p>
+ <h3>键盘</h3><p>空格播放或暂停　← → 进退半拍　逗号、句号进退一帧　[ ] 切上一句或下一句　L 循环这句　F 专注模式　H 在专注全屏时收起或展开数拍栏　Esc 退出</p>
 </div></dialog>
 <dialog id="lightbox"><div class="dialogHead"><h2 id="cap"></h2><button class="close">关闭 ×</button></div>
 <div class="talkbar">

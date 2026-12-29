@@ -58,6 +58,27 @@ footer a{margin:0 .45em;display:inline-block}
 }
 @media(max-width:350px){.identity em{display:none}.nextBtns{gap:4px}.nextBtns button{font-size:12px;padding:4px 8px}}
 
+#toggleCoach{display:none}
+.focus #toggleCoach{display:inline-flex;position:absolute;top:16px;left:16px;z-index:5;
+ background:#0a1622d6;color:var(--a);border-color:#ffffff40;padding:.38em .8em}
+.focus #mirrorflag,.focus.coach-folded #coach{display:none}
+.focus.coach-folded .view{grid-template-columns:minmax(0,1fr);min-height:0;flex:1 1 240px}
+@media(max-width:750px){
+ .focus #toggleCoach,.focus #exit{top:8px;min-height:44px;font-size:14px}
+ .focus #toggleCoach{left:8px}.focus #exit{right:8px}
+ .focus.coach-folded .movie{flex:1 0 auto;max-height:100dvh}
+}
+@media(max-width:750px) and (orientation:landscape){
+ .focus.coach-folded .movie{aspect-ratio:auto;flex:1 0 45dvh}
+ .focus.coach-folded #deck{padding:4px 10px}
+ .focus.coach-folded .ctrl{grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}
+ .focus.coach-folded .move{grid-column:span 4}
+ .focus.coach-folded #speeds{grid-column:span 4}
+ .focus.coach-folded #speeds button{min-width:0;padding-inline:0;font-size:12px}
+ .focus.coach-folded .ctrl>button,.focus.coach-folded .ctrl>select{grid-column:span 2}
+ .focus.coach-folded .context{display:none}
+}
+
 /* Accessible ordinary browser/VR browser flat practice, also the no-XR fallback. */
 #vrEnter{white-space:nowrap;color:var(--a);border-color:#397a72}
 #vrBanner{display:flex;align-items:center;justify-content:space-between;gap:1em;padding:.8em 1.1em;background:#14273b;border-bottom:1px solid #397a72;flex:none}

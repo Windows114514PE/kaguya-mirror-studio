@@ -1,11 +1,68 @@
-/* The network version uses byte ranges. The portable version only uses embedded bytes.
-   Browser requests for unrelated assets are never needed to start practising. */
+/* Online video playback starts only after a complete local copy is available.
+   Extracted sites and standalone documents already have local media. */
 const distribution=(()=>{
   const setup=JSON.parse(document.getElementById('edition').textContent);
   const standalone=setup.kind==='offline', urlMap=new Map(), buttons=new Map();
   const firstPage=setup.home, relative=name=>(setup.resources[name]||'media/'+name);
   const typeOf=name=>({mp4:'video/mp4',mp3:'audio/mpeg',m4a:'audio/mp4',png:'image/png',pdf:'application/pdf'})[name.split('.').pop()];
   let segments=[],receive=0,last=-1;
+  const downloadVideos=!standalone&&location.protocol!=='file:';
+  let previewDownload=null;
+  async function localVideo(name,progress,controller,refresh=false){
+    const size=setup.videos[name],src=relative(name);
+    const key=new URL(src,location.href);
+    key.searchParams.set('videoBytes',size);
+    let cache;
+    try{
+      cache=await caches.open('kaguya-videos-v1');
+      const stored=!refresh&&await cache.match(key);
+      if(stored){
+        const blob=await stored.blob();
+        if(blob.size===size)return blob;
+        await cache.delete(key);
+      }
+    }catch{} // Private browsing or quota restrictions still allow in-tab playback.
+    const {signal}=controller;
+    let timer;
+    const resetTimeout=()=>{
+      clearTimeout(timer);
+      timer=setTimeout(()=>controller.abort(),45000);
+    };
+    let blob;
+    try{
+      resetTimeout();
+      const response=await fetch(src,{signal,cache:'no-store'});
+      if(response.status!==200||!response.body){
+        controller.abort();throw new Error('Incomplete video response');
+      }
+      let received=0,lastPercent=0;
+      const meter=new TransformStream({transform(chunk,out){
+        resetTimeout();
+        received+=chunk.byteLength;
+        if(received>size)throw new Error('Unexpected video size');
+        const percent=Math.floor(100*received/size);
+        if(percent!==lastPercent){progress(percent);lastPercent=percent}
+        out.enqueue(chunk);
+      }});
+      blob=await new Response(response.body.pipeThrough(meter),{headers:{'Content-Type':'video/mp4'}}).blob();
+      if(blob.size!==size)throw new Error('Incomplete video');
+    }finally{clearTimeout(timer)}
+    if(cache)cache.put(key,new Response(blob)).catch(()=>{});
+    return blob;
+  }
+  async function loadDance(refresh=false){
+    $('waiting').hidden=false;$('error').hidden=true;
+    const progress=p=>txt('waiting','正在下载示范（'+Math.round(setup.dance/1e6)+' MB）· '+p+'%');
+    progress(0);
+    try{
+      const blob=await localVideo('dance.mp4',progress,new AbortController(),refresh);
+      txt('movieError','无法播放本地视频。请重新载入或更换浏览器。');
+      wire('dance.mp4',URL.createObjectURL(blob));
+    }catch{
+      txt('movieError','示范视频未下载完整。检查网络连接后重新载入。');
+      $('waiting').hidden=true;$('error').hidden=false;
+    }
+  }
   function picture(k){
     return standalone?'data:image/webp;base64,'+pics[k]:'media/p/'+k+'.webp';
   }
@@ -45,15 +102,22 @@ const distribution=(()=>{
     if(item){item.disabled=false;item.removeAttribute('aria-busy')}
   }
   function retry(){
+    if(downloadVideos){
+      const old=urlMap.get('dance.mp4');
+      if(old)URL.revokeObjectURL(old);
+      loadDance(true);return;
+    }
     if(!urlMap.has('dance.mp4'))return;
     $('waiting').hidden=false;$('error').hidden=true;
     wire('dance.mp4',urlMap.get('dance.mp4'));
   }
   function closeFile(){
+    previewDownload?.abort();previewDownload=null;
     for(const el of all('#preview video,#preview audio')){el.pause();el.removeAttribute('src');el.load()}
+    if(downloadVideos&&$('fileSave').href.startsWith('blob:'))URL.revokeObjectURL($('fileSave').href);
     $('preview').replaceChildren();
   }
-  function openFile(btn){
+  async function openFile(btn){
     halt();stopSpeech();closeFile();
     const name=btn.dataset.file,src=urlMap.get(name),kind=typeOf(name).split('/')[0];
     if(!src)return;
@@ -61,6 +125,21 @@ const distribution=(()=>{
     file.href=src;file.download=btn.dataset.save;file.target='_blank';file.rel='noopener noreferrer';
     txt('mediaTitle',btn.dataset.title);txt('mediaHint',btn.dataset.hint);
     const container=$('preview');
+    $('extras').showModal();
+    if(downloadVideos&&kind==='video'){
+      const controller=previewDownload=new AbortController();
+      const progress=p=>txt('mediaHint','下载视频到本地 · '+p+'%');
+      progress(0);
+      try{
+        const blob=await localVideo(name,progress,controller);
+        if(previewDownload!==controller)return;
+        file.href=URL.createObjectURL(blob);
+        txt('mediaHint',btn.dataset.hint);
+      }catch{
+        if(previewDownload===controller)txt('mediaHint','下载未完成。关闭后重新打开可重试。');
+        return;
+      }
+    }
     if(kind==='application'){
       const link=document.createElement('a');link.href=src;link.target='_blank';link.rel='noopener noreferrer';
       link.textContent='在新标签页打开舞谱';container.appendChild(link);
@@ -71,12 +150,11 @@ const distribution=(()=>{
       const img=document.createElement('img');img.alt=btn.dataset.title;img.src=src;container.appendChild(img);
     }else{
       const media=document.createElement(kind);media.controls=true;media.playsInline=true;
-      media.preload='metadata';media.src=src;
+      media.preload='metadata';media.src=file.href;
       media.onError=null;
       media.addEventListener('error',()=>{if(media.hasAttribute('src'))txt('mediaHint','当前浏览器无法预览，可保存后播放。')});
       container.appendChild(media);
     }
-    $('extras').showModal();
     const media=container.querySelector('audio,video');
     if(media)media.play().catch(()=>{});
   }
@@ -109,13 +187,16 @@ const distribution=(()=>{
     $('shareLink').onfocus=()=>$('shareLink').select();
     window.addEventListener('hashchange',followHash);followHash();
     if(!standalone){
-      for(const name of ['dance.mp4','coach.m4a',...buttons.keys()])wire(name,relative(name));
+      if(downloadVideos)loadDance();
+      else wire('dance.mp4',relative('dance.mp4'));
+      for(const name of ['coach.m4a',...buttons.keys()])wire(name,relative(name));
       // The first teaching phrases are in the initial response.
       const t=document.createElement('script');t.src='assets/commands.js';
       t.onerror=()=>flash('部分口令未载入，仍可切到数拍子');
       document.head.appendChild(t);
     }
     let buffering=0;
+    if(downloadVideos)v.addEventListener('loadeddata',()=>flash('本地播放就绪'),{once:true});
     const clearLoad=()=>{
       clearTimeout(buffering);
       if(loaded&&v.readyState>=2&&!v.seeking)$('waiting').hidden=true;
@@ -124,7 +205,7 @@ const distribution=(()=>{
       clearTimeout(buffering);
       buffering=setTimeout(()=>{
         if(v.error||!loaded||!v.seeking&&v.readyState>=3)return;
-        txt('waiting',standalone?'定位画面中…':'正在缓冲示范…');$('waiting').hidden=false;
+        txt('waiting','定位画面中…');$('waiting').hidden=false;
       },450);
     };
     for(const ev of ['waiting','seeking'])v.addEventListener(ev,hint);
@@ -429,7 +510,18 @@ function draw(t){
   ctx.beginPath();ctx.arc(dx,dy,21,0,2*Math.PI);ctx.fillStyle='#0b172bea';ctx.fill();ctx.fillStyle=col;ctx.font='bold 26px "Microsoft YaHei UI",sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(j%2?'左':'右',dx,dy);
  }
 }
+function showCoach(folded){
+ body.classList.toggle('coach-folded',folded);
+ $('toggleCoach').setAttribute('aria-expanded',String(!folded));
+ txt('toggleCoach',folded?'展开数拍栏':'收起数拍栏');
+}
+function toggleCoach(){
+ if(!body.classList.contains('focus'))return;
+ const folded=!body.classList.contains('coach-folded');
+ showCoach(folded);save('foldCoach',folded);
+}
 function focusMode(enable=!body.classList.contains('focus')){
+ showCoach(enable&&safeGet('foldCoach')===true);
  body.classList.toggle('focus',enable);$('exit').hidden=!enable;txt('focus',enable?'退出专注':'专注全屏');
  if(enable&&document.fullscreenEnabled&&!document.fullscreenElement){document.documentElement.requestFullscreen().catch(()=>{})}
  if(!enable&&document.fullscreenElement)document.exitFullscreen().catch(()=>{});
@@ -490,7 +582,7 @@ function bind(){
  $('pair').onclick=e=>{let b=e.target.closest('button');if(b)helpPair(b)};
  on('shotPrev',()=>moveTalk(-1));on('shotNext',()=>moveTalk(1));
  on('goShot',()=>{$('lightbox').close();fitTime(spot.t);toTime(spot.t);topStage()});
- on('focus',()=>focusMode());on('exit',()=>focusMode(false));
+ on('focus',()=>focusMode());on('exit',()=>focusMode(false));on('toggleCoach',toggleCoach);
  on('help',()=>{halt();$('guide').showModal()});all('.close').forEach(b=>b.onclick=()=>b.closest('dialog').close());
  on('resume',()=>{if(!prior)return;fitTime(prior.time);toTime(prior.time);topStage()});
  $('seek').addEventListener('input',()=>{
@@ -505,6 +597,7 @@ function bind(){
   if($('guide').open||$('sharing').open||$('extras').open)return;
   if($('lightbox').open){if(e.key==='ArrowLeft')$('shotPrev').click();if(e.key==='ArrowRight')$('shotNext').click();return}
   let key=e.key.toLowerCase();
+  if(key==='h'&&!e.repeat&&!e.isComposing)toggleCoach();
   const shortcut={' ':playPause,'arrowright':()=>stepBy(1),'arrowleft':()=>stepBy(-1),',':()=>stepBy(-1,'frame'),'.':()=>stepBy(1,'frame'),'[':()=>goGroup(G[activeG.index-1],false),']':()=>goGroup(G[activeG.index+1],false),l:only,f:()=>focusMode(),escape:()=>focusMode(false)};
   if(shortcut[key]){e.preventDefault();shortcut[key]()}
  });

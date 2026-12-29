@@ -2,7 +2,7 @@
 
 跟着《我喜欢我自己》练动作。面对屏幕，画面左边跟自己的左边，右边跟右边。
 
-**[进入练习室](https://windows114514pe.github.io/kaguya-mirror-studio/)　[直接练 C1 副歌](https://windows114514pe.github.io/kaguya-mirror-studio/#C1)　[单文件离线版说明](#offline)**
+**[进入练习室](https://windows114514pe.github.io/kaguya-mirror-studio/)　[直接练 C1 副歌](https://windows114514pe.github.io/kaguya-mirror-studio/#C1)　[下载离线版](https://github.com/Windows114514PE/kaguya-mirror-studio/releases/latest)**
 
 ![镜面练习室起势](web/first.webp)
 
@@ -12,7 +12,8 @@
 | --- | --- |
 | 把当前这句发给同伴 | 点「扫码」，复制带编号的链接。二维码指向练习室首页 |
 | 查某个动作 | 在「选一句练」里输入编号或关键词，比如 C1、捂嘴 |
-| 脱网练习 | 使用已交付的约 452 MB 单文件 HTML；保存到电脑后用 Chrome 或 Edge 打开即可 |
+| 远距离跟练 | 点「专注全屏」，再点「收起数拍栏」。按 H 也能切换。退出全屏后恢复普通布局 |
+| 脱网练习 | 完整解压 [发布包](#offline)，用 Chrome 或 Edge 打开 `docs/index.html` |
 | 在手机上练 | 用手机浏览器打开在线版。进度存在该浏览器内 |
 | 找演出文件 | 页面底部「排练与上台」可以预览或保存音乐、彩排、速记图和 62 页 PDF |
 
@@ -29,9 +30,15 @@
 [原视频](https://www.youtube.com/watch?v=aLafw8LK3ok) 的 00:25 对应有声截段的起点。上台短版时长 01:02.30，长版 03:26.55，保留现场声。长版结尾接了同一录音较早的副歌尾音。分句和动作命名用于排练，原画、歌曲及编舞的权利归原权利人所有。
 
 <a id="offline"></a>
-## 单文件离线版
+## 离线练习
 
-现有 GitHub Release 尚无可用下载附件，页面不再链接到失效的下载地址。已交付给原使用者的单文件 HTML 可直接双击打开，不依赖旁边的素材目录，也不需要联网。其他使用者可从自己有权使用的本地素材构建；本次收尾没有新增上传音乐或视频文件。
+1. 在 [发布页](https://github.com/Windows114514PE/kaguya-mirror-studio/releases/latest) 下载「Source code (zip)」。
+2. 完整解压压缩包。
+3. 用 Chrome 或 Edge 打开 `docs/index.html`。
+
+保留整个 `docs` 文件夹即可。单独移动 `index.html` 会导致页面找不到视频和脚本。
+
+网页版首次打开时会先下载完整示范视频（约 85 MB）。「排练与上台」里的视频在点开时下载。视频下载完成后从本地播放。浏览器允许保存缓存时，再次打开会复用已下载的视频。清理缓存后需重新下载。网页版的页面、图解和讲解仍需联网加载。
 
 ## 从源码构建
 
@@ -45,7 +52,7 @@ python web/serve.py 8765
 
 浏览器访问 `http://127.0.0.1:8765/`。也可直接双击 `dist/kaguya-studio.html`。网页单文件内嵌所有视频、配图、声音和舞谱，分块解码。练舞时不请求其他本地文件或远端服务，主动打开外部链接需要联网。
 
-- `docs/` 是 GitHub Pages 静态站。媒体按需请求，主视频和讲解支持按时间跳转。
+- `docs/` 是 GitHub Pages 静态站，也支持解压后在本地打开。
 - `web/` 包含界面模板、交互代码、单文件打包、预览和验收脚本。`web/build.py` 读取 `work/` 的舞谱和音频索引、`docs/media/` 的已编码文件。
 - `work/` 保存逐拍动作原稿、语音台本、口令、姿态数据、原分体版模板、制图、字幕、剪辑和测试脚本。`work/book.html` 与配套图片保留了舞谱排版源稿。
 - 修改动作文字后可运行 `python work/data.py` 生成 `work/data.json`。语音、口令或拍点变化时还要相应更新素材与索引，再重建页面。
@@ -53,7 +60,7 @@ python web/serve.py 8765
 
 原始制作流程依赖 FFmpeg、Windows 中文语音、字体、Python 图像及姿态工具，以及制作者自行提供的原始视频。`web/prepare_media.py` 用来从这些本地制作结果重新编码已发布的素材。常规网页打包可跳过这一步。原始录屏、第三方模型权重和临时处理缓存均未纳入仓库。
 
-## 校验
+## 历史版本校验
 
 v1.0.0 单文件 SHA-256
 

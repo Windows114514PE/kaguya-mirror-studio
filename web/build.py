@@ -11,7 +11,7 @@ DOCS=ROOT/'docs'
 MEDIA=DOCS/'media'
 GITHUB='https://github.com/Windows114514PE/kaguya-mirror-studio'
 HOME='https://windows114514pe.github.io/kaguya-mirror-studio/'
-DOWNLOAD=GITHUB+'#offline'
+DOWNLOAD=GITHUB+'/releases/latest'
 FILES=[
  ('副歌与整段','按需选练',[
  ('chorus.mp4','副歌三遍','02:08','06-副歌三遍','第一遍只走脚，第二遍加手，最后跟原速。'),
@@ -67,9 +67,11 @@ def get_template(standalone,hosted_media=None):
         late={k:v for k,v in voice['all'].items() if k not in ready}
         voice['all']={k:v for k,v in voice['all'].items() if k in ready}
         (assets/'commands.js').write_text('Object.assign(call.all,'+js(late)+');\n',encoding='utf8',newline='\n')
-        style='<link rel="stylesheet" href="assets/studio.css?v=vr-20261227">'
-        script='<script src="assets/studio.js?v=vr-20261227"></script>'
+        style='<link rel="stylesheet" href="assets/studio.css?v=1.1.0">'
+        script='<script src="assets/studio.js?v=1.1.0"></script>'
     cfg={'kind':'offline' if standalone else 'online','home':HOME,'total':sum((MEDIA/n).stat().st_size for n in ORDER),'dance':(MEDIA/'dance.mp4').stat().st_size,'resources':hosted_media or {}}
+    if not standalone:
+        cfg['videos']={n:(MEDIA/n).stat().st_size for n in ORDER if n.endswith('.mp4')}
     edition='<script type="application/json" id="edition">'+js(cfg)+'</script>'
     icon='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="13" fill="#87eed3"/><path d="M25 8a13 13 0 1 0 7 19A13 13 0 0 1 25 8Z" fill="#111b2b"/></svg>'
     values={
@@ -79,7 +81,7 @@ def get_template(standalone,hosted_media=None):
       'ERROR':'请确认 HTML 下载完整，再用 Chrome 或 Edge 打开。' if standalone else '请确认网络连接后重试。也可以先看下方的分拍图解。',
       'STATE':'载入配套内容…' if standalone else '点击预览或保存',
       'ONLINE':HOME,'RESOURCES':resource_cards(),'STYLE':style,
-      'FOOT':('单文件版 · 排练无需联网。' if standalone else '<a href="'+DOWNLOAD+'" rel="noreferrer noopener" target="_blank">单文件离线版说明</a>'),
+      'FOOT':('单文件版 · 排练无需联网。' if standalone else '<a href="'+DOWNLOAD+'" rel="noreferrer noopener" target="_blank">下载离线版</a>'),
       'THUMBS':js(images),'CALLS':js(voice),'SCRIPT':edition+'\n'+script,
       **{k:js(json.loads(read(W/v))) for k,v in [('NARRATION','narration.json'),('DATA','data.json'),('VOICE','voices.json'),('POINTS','points.json')]}}
     html=re.sub(r'__([A-Z]+)__',lambda m:values.get(m[1],m[0]),read(APP/'index.template'))

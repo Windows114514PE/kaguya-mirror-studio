@@ -35,7 +35,18 @@ function draw(t){
   ctx.beginPath();ctx.arc(dx,dy,21,0,2*Math.PI);ctx.fillStyle='#0b172bea';ctx.fill();ctx.fillStyle=col;ctx.font='bold 26px "Microsoft YaHei UI",sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(j%2?'左':'右',dx,dy);
  }
 }
+function showCoach(folded){
+ body.classList.toggle('coach-folded',folded);
+ $('toggleCoach').setAttribute('aria-expanded',String(!folded));
+ txt('toggleCoach',folded?'展开数拍栏':'收起数拍栏');
+}
+function toggleCoach(){
+ if(!body.classList.contains('focus'))return;
+ const folded=!body.classList.contains('coach-folded');
+ showCoach(folded);save('foldCoach',folded);
+}
 function focusMode(enable=!body.classList.contains('focus')){
+ showCoach(enable&&safeGet('foldCoach')===true);
  body.classList.toggle('focus',enable);$('exit').hidden=!enable;txt('focus',enable?'退出专注':'专注全屏');
  if(enable&&document.fullscreenEnabled&&!document.fullscreenElement){document.documentElement.requestFullscreen().catch(()=>{})}
  if(!enable&&document.fullscreenElement)document.exitFullscreen().catch(()=>{});
@@ -96,7 +107,7 @@ function bind(){
  $('pair').onclick=e=>{let b=e.target.closest('button');if(b)helpPair(b)};
  on('shotPrev',()=>moveTalk(-1));on('shotNext',()=>moveTalk(1));
  on('goShot',()=>{$('lightbox').close();fitTime(spot.t);toTime(spot.t);topStage()});
- on('focus',()=>focusMode());on('exit',()=>focusMode(false));
+ on('focus',()=>focusMode());on('exit',()=>focusMode(false));on('toggleCoach',toggleCoach);
  on('help',()=>{halt();$('guide').showModal()});all('.close').forEach(b=>b.onclick=()=>b.closest('dialog').close());
  on('resume',()=>{if(!prior)return;fitTime(prior.time);toTime(prior.time);topStage()});
  $('seek').addEventListener('input',()=>{
@@ -111,6 +122,7 @@ function bind(){
   if($('guide').open||$('sharing').open||$('extras').open)return;
   if($('lightbox').open){if(e.key==='ArrowLeft')$('shotPrev').click();if(e.key==='ArrowRight')$('shotNext').click();return}
   let key=e.key.toLowerCase();
+  if(key==='h'&&!e.repeat&&!e.isComposing)toggleCoach();
   const shortcut={' ':playPause,'arrowright':()=>stepBy(1),'arrowleft':()=>stepBy(-1),',':()=>stepBy(-1,'frame'),'.':()=>stepBy(1,'frame'),'[':()=>goGroup(G[activeG.index-1],false),']':()=>goGroup(G[activeG.index+1],false),l:only,f:()=>focusMode(),escape:()=>focusMode(false)};
   if(shortcut[key]){e.preventDefault();shortcut[key]()}
  });
